@@ -14,7 +14,7 @@ const NAME_KEY = "ardy.name";
 const RING_LEN = 113.1;      // 2πr for r = 18
 
 const HERO = {
-  hungry: { src: "images/ardy-hungry.jpg", alt: "Ardy looking up at the camera, hoping for food" },
+  hungry: { src: "images/ardy-and-dessa.jpg", alt: "Ardy cuddling with Dessa" },
   fed: { src: "images/ardy-fed.jpg", alt: "Ardy lying on the rug, content" },
   rest: { src: "images/ardy-resting.jpg", alt: "Ardy resting his head on the rug" },
 };
